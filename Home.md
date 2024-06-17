@@ -11,14 +11,14 @@ Welcome to the semantic-search-demo wiki!
 
 ### Xinli:
 
-> Demo page:
->
-> 1. Add description about why we are making this demo, what is semantic search. Could also provide some hyperlink for related reads, GitHub Discussion page. 
-> 2. Feedback collection mechanism:
->     - user enter a search query on the search box, and 10 results will be returned
->     - -> the searched query and returned results are sent to the GitHub Discussion
->     - -> Ask the user to vote on the best/most relevant search results (a static input box under the feedback session, or a pop up box),
->     - -> if the user provided a vote (0 means none of the results are relevant, 1 means the first return results is best, 10 means the 10th results is the best), send the vote to GitHub Discussion (ideally, should be under the same discussion with the search query)
+Demo page:
+
+1. Add description about why we are making this demo, what is semantic search. Could also provide some hyperlink for related reads, GitHub Discussion page. 
+2. Feedback collection mechanism:
+    - user enter a search query on the search box, and 10 results will be returned
+    - -> the searched query and returned results are sent to the GitHub Discussion
+    - -> Ask the user to vote on the best/most relevant search results (a static input box under the feedback session, or a pop up box),
+    - -> if the user provided a vote (0 means none of the results are relevant, 1 means the first return results is best, 10 means the 10th results is the best), send the vote to GitHub Discussion (ideally, should be under the same discussion with the search query)
 
 ### Anthony:
 
